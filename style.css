@@ -1,0 +1,428 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background: #f7f8fa;
+  color: #20222b;
+  font:
+    14px "Inter Variable",
+    sans-serif;
+}
+header,
+article,
+.shorten,
+.box,
+dialog {
+  background: white;
+  border: 1px solid #e5e6eb;
+  border-radius: 16px;
+}
+header {
+  border-radius: 0;
+  border-width: 0 0 1px;
+}
+nav,
+main {
+  width: min(1140px, 94%);
+  margin: auto;
+}
+nav,
+section,
+button,
+label,
+.shorten,
+td div,
+nav strong,
+.legend {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+nav {
+  height: 74px;
+  gap: 24px;
+}
+nav strong {
+  font-size: 25px;
+  letter-spacing: -1px;
+  margin-right: 30px;
+}
+svg.lucide {
+  width: 17px;
+  height: 17px;
+  flex: none;
+}
+nav strong svg.lucide {
+  background: #ff6036;
+  color: white;
+  border-radius: 10px;
+  padding: 6px;
+  width: 35px;
+  height: 35px;
+}
+span {
+  flex: 1;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  min-width: 0;
+}
+button,
+select {
+  cursor: pointer;
+  font-weight: 550;
+}
+button {
+  color: #686d79;
+  padding: 6px;
+  justify-content: center;
+}
+button:hover,
+.current,
+a:hover {
+  color: #e34a20;
+}
+nav button:not(.dark) {
+  height: 100%;
+  border-bottom: 2px solid transparent;
+}
+nav button.current {
+  border-color: currentColor;
+}
+small,
+p {
+  color: #727784;
+  font-size: 13px;
+  font-weight: 450;
+  letter-spacing: 0;
+}
+nav small,
+h2 + small {
+  background: #f2f3f6;
+  padding: 5px 9px;
+  border-radius: 20px;
+}
+.primary,
+.dark,
+aside {
+  background: #22242c;
+  color: white;
+  border-radius: 9px;
+  padding: 11px 18px;
+}
+.primary {
+  background: #f95427;
+  padding: 15px 23px;
+}
+.primary:hover,
+.dark:hover {
+  color: white;
+  filter: brightness(0.93);
+}
+main {
+  padding: 34px 0 60px;
+}
+h1,
+h2 {
+  margin: 0;
+  letter-spacing: -0.04em;
+  font-size: 31px;
+  font-weight: 650;
+}
+h2 {
+  font-size: 18px;
+  letter-spacing: -0.025em;
+}
+.box {
+  padding: 10px 13px;
+  border-radius: 9px;
+  font-size: 13px;
+  color: #434650;
+  position: relative;
+}
+select {
+  appearance: none;
+  padding-right: 22px;
+  max-width: 160px;
+}
+.box:has(select) svg:last-child {
+  position: absolute;
+  right: 10px;
+  pointer-events: none;
+}
+.shorten {
+  margin: 23px 0;
+  padding: 10px 10px 10px 23px;
+  gap: 16px;
+  box-shadow: 0 2px 5px #14233f05;
+  color: #818795;
+}
+.shorten > svg.lucide {
+  width: 23px;
+  height: 23px;
+}
+.shorten input {
+  flex: 1;
+  font-size: 15px;
+  color: #20222b;
+}
+input {
+  outline: none;
+}
+.shorten:focus-within,
+label:focus-within {
+  border-color: coral;
+}
+.charts {
+  display: grid;
+  grid-template-columns: 2.1fr 1fr;
+  gap: 22px;
+  margin: 22px 0;
+}
+article {
+  min-width: 0;
+  padding: 24px;
+  box-shadow: 0 2px 4px #18244b04;
+}
+.metric {
+  font-size: 37px;
+  font-weight: 650;
+  letter-spacing: -1.5px;
+  margin: 12px 0;
+}
+.recharts-cartesian-axis line {
+  display: none;
+}
+.recharts-cartesian-grid line {
+  stroke: #e7e7ee;
+}
+.recharts-cartesian-axis {
+  font-size: 12px;
+}
+.tabs {
+  display: flex;
+  gap: 22px;
+  border-bottom: 1px solid #eee;
+}
+.tabs button {
+  text-transform: capitalize;
+  padding: 6px 0 12px;
+  font-size: 15px;
+}
+.active {
+  color: #20222b;
+  border-bottom: 2px solid coral;
+}
+.ring {
+  display: grid;
+  place-items: center;
+  margin: 13px auto;
+}
+.ring > * {
+  grid-area: 1/1;
+}
+.ring strong {
+  text-align: center;
+  font-size: 21px;
+}
+.ring small {
+  display: block;
+}
+.legend {
+  font-size: 13px;
+  margin-top: 11px;
+  color: #535765;
+}
+.legend i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+.legend b {
+  width: 58px;
+  text-align: right;
+  color: #242630;
+  font-weight: 600;
+}
+.box input {
+  width: 145px;
+}
+.scroll {
+  overflow: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  text-align: left;
+  white-space: nowrap;
+  font-size: 13px;
+}
+th,
+td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+th {
+  background: #f8f9fb;
+  color: #707684;
+  font-weight: 500;
+}
+td {
+  font-weight: 600;
+}
+td div > svg.lucide {
+  background: #fff0e9;
+  color: #fa5c30;
+  padding: 7px;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+td > a {
+  display: block;
+  max-width: 32vw;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: #727784;
+  font-weight: 400;
+}
+td:last-child,
+th:last-child {
+  text-align: center;
+  width: 80px;
+}
+td button {
+  margin: auto;
+}
+td div button {
+  margin: 0;
+}
+dialog {
+  padding: 30px;
+  width: min(390px, 94%);
+}
+dialog::backdrop {
+  background: #13142266;
+}
+dialog form {
+  display: grid;
+  gap: 14px;
+  margin: 24px 0;
+}
+dialog input {
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+dialog input:focus {
+  border-color: coral;
+}
+.close {
+  float: right;
+}
+aside {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+[role="alert"] {
+  color: #be3417;
+}
+@media (max-width: 820px) {
+  .charts {
+    grid-template-columns: 1fr;
+  }
+  nav {
+    gap: 8px;
+    flex-wrap: wrap;
+    height: auto;
+    padding: 12px 0;
+  }
+  nav strong {
+    margin: 0;
+  }
+  nav button:not(.dark) {
+    order: 5;
+    width: 46%;
+  }
+  article {
+    padding: 15px;
+  }
+  section {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  main {
+    padding-top: 20px;
+  }
+  .box {
+    padding: 9px;
+  }
+  .shorten {
+    padding: 8px;
+    gap: 4px;
+  }
+  .shorten input {
+    font-size: 13px;
+  }
+  .shorten > svg,
+  .primary svg {
+    display: none;
+  }
+  .primary,
+  .dark {
+    padding: 12px;
+    font-size: 13px;
+  }
+  h1 {
+    font-size: 24px;
+  }
+  .box:has(input) {
+    width: 100%;
+    margin-top: 10px;
+  }
+  .box input {
+    width: 100%;
+  }
+  td > a {
+    max-width: 200px;
+  }
+  nav small {
+    font-size: 11px;
+  }
+}
+.qr p,
+section > a {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.qr img {
+  display: block;
+  width: 100%;
+  image-rendering: pixelated;
+}
+.qr a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+td div button + button {
+  margin-left: -8px;
+}

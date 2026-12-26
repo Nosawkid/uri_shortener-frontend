@@ -1,0 +1,1 @@
+{"name":"shortlink-ui","private":true,"type":"module","scripts":{"dev":"vite","build":"vite build","preview":"vite preview","test":"node --test data.test.js"},"dependencies":{"@fontsource-variable/inter":"^6.0.0","lucide-react":"^1.96.0","react":"^19.3.1","react-dom":"^19.3.1","react-is":"^19.3.1","recharts":"^3.11.3"},"devDependencies":{"prettier":"^3.10.3","vite":"^7.3.8"}}
