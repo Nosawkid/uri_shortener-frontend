@@ -304,7 +304,7 @@ function App() {
     wait(true);
     result("");
     try {
-      const { short_url } = await api("/urls/", { original_link });
+      const { short_url } = await api("/urls", { original_link });
       result(rememberLink(short_url));
       form.reset();
       filter("");
